@@ -1,0 +1,33 @@
+Metadata-Version: 2.4
+Name: deltacleaner
+Version: 0.1.4
+Summary: Production-ready Delta Lake Data Cleaning Framework for Databricks and Apache Spark
+Author-email: Jay Gupta <jaygupta9584@gmail.com>
+License: MIT
+Project-URL: Homepage, https://github.com/jaygupta/deltacleaner
+Project-URL: Documentation, https://github.com/jaygupta/deltacleaner
+Project-URL: Repository, https://github.com/jaygupta/deltacleaner
+Project-URL: Issues, https://github.com/jaygupta/deltacleaner/issues
+Keywords: spark,pyspark,databricks,delta,delta-lake,etl,data-cleaning,data-quality,pipeline
+Classifier: Development Status :: 3 - Alpha
+Classifier: Programming Language :: Python :: 3
+Classifier: Programming Language :: Python :: 3.11
+Classifier: Programming Language :: Python :: 3.12
+Classifier: License :: OSI Approved :: MIT License
+Classifier: Operating System :: OS Independent
+Classifier: Framework :: Apache Spark
+Classifier: Topic :: Database
+Classifier: Topic :: Software Development :: Libraries
+Requires-Python: >=3.11
+Description-Content-Type: text/markdown
+License-File: licence
+Requires-Dist: pyspark>=4.0.0
+Requires-Dist: delta-spark>=4.0.0
+Provides-Extra: dev
+Requires-Dist: pytest>=8.0; extra == "dev"
+Requires-Dist: black>=24.0; extra == "dev"
+Requires-Dist: isort>=5.13; extra == "dev"
+Requires-Dist: mypy>=1.10; extra == "dev"
+Requires-Dist: build>=1.2; extra == "dev"
+Requires-Dist: twine>=5.0; extra == "dev"
+Dynamic: license-file

@@ -1,0 +1,10 @@
+pyspark>=4.0.0
+delta-spark>=4.0.0
+
+[dev]
+pytest>=8.0
+black>=24.0
+isort>=5.13
+mypy>=1.10
+build>=1.2
+twine>=5.0
